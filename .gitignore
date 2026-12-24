@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
