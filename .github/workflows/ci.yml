@@ -45,7 +45,7 @@ jobs:
           docker run --rm formation-cicd-java:ci > resultat.txt
           grep -q "Résultat : 30" resultat.txt
           
-            - name: Connexion au registre GitHub
+      - name: Connexion au registre GitHub
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: docker/login-action@v3
         with:
@@ -57,4 +57,4 @@ jobs:
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           docker tag formation-cicd-java:ci ghcr.io/decoboy/formation-cicd-java:latest
-          docker push ghcr.io/decoboy/formation-cicd-java:latest    
+          docker push ghcr.io/decoboy/formation-cicd-java:latest
